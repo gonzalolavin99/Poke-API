@@ -127,7 +127,6 @@ export default function Pokedex() {
             animate={{ opacity: 1, y: 0 }}
             className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-3xl overflow-hidden shadow-2xl"
           >
-            {/* Header */}
             <div className="bg-gradient-to-r from-green-400 to-green-500 p-4">
               <div className="flex justify-between items-center">
                 <h1 className="text-2xl font-bold text-gray-900">
@@ -143,7 +142,6 @@ export default function Pokedex() {
 
             <div className="p-8">
               <div className="grid md:grid-cols-2 gap-8">
-                {/* Left Column - Image and Basic Info */}
                 <motion.div
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
@@ -189,14 +187,12 @@ export default function Pokedex() {
                   </div>
                 </motion.div>
 
-                {/* Right Column - Detailed Info */}
                 <motion.div
                   initial={{ opacity: 0, x: 20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.3 }}
                   className="space-y-6"
                 >
-                  {/* Physical Attributes */}
                   <div className="bg-white rounded-2xl p-6 shadow-lg">
                     <h3 className="text-lg font-bold text-gray-700 mb-4">
                       Physical Attributes
@@ -231,14 +227,12 @@ export default function Pokedex() {
                     </div>
                   </div>
 
-                  {/* Description */}
                   <div className="bg-blue-100 rounded-2xl p-6">
                     <p className="text-gray-700 leading-relaxed">
                       {getDescription()}
                     </p>
                   </div>
 
-                  {/* Stats */}
                   <div className="bg-white rounded-2xl p-6 shadow-lg">
                     <h3 className="text-lg font-bold text-gray-700 mb-4">
                       Base Stats
